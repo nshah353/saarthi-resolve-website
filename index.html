@@ -14,11 +14,9 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Lato,Arial,sans-serif;line-height:1.7}
 a{color:inherit}
 .wrap{width:min(1120px,92%);margin:auto}
-.top{padding:18px 0;border-bottom:1px solid var(--line);background:var(--paper)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top{padding:12px 0;border-bottom:2px solid var(--gold);background:#fff7eb}.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:700;letter-spacing:.07em;text-decoration:none}
-.brand img{width:54px;height:54px;object-fit:contain}
-.brand span{color:var(--teal)}h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif}
+.brand img{width:480px;height:auto;max-height:115px;object-fit:contain;object-position:left center}.brand span{color:var(--teal)}h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif}
 .navlinks{display:flex;gap:24px;align-items:center}
 .navlinks a{text-decoration:none;font-size:.92rem;color:var(--muted)}
 .navlinks a:hover{color:var(--teal)}
@@ -64,6 +62,9 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
 .footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .disclaimer{font-size:.8rem;color:#6c797c;max-width:900px;margin-top:14px}
 @media(max-width:760px){
+.brand img{width:min(100%,360px);max-height:90px}
+.nav{justify-content:center}
+.brand{justify-content:center}
 .navlinks{gap:12px}
 .navlinks a:not(.pill){display:none}
 .hero{padding:60px 0}
@@ -79,12 +80,16 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
 <body>
 <header class="top">
   <div class="wrap nav">
-<a class="brand" href="#home"><img src="Saarthi%20Resolve%20Final%20Logo.png" alt="Saarthi Resolve logo"><span>SAARTHI<br>RESOLVE</span></a>    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#services">Services</a>
-      <a href="#approach">Our approach</a>
-      <a href="#founder">Founder</a>
-  <a href="#partners">Partners</a>    
-  <a class="pill" href="#contact">Start a conversation</a>
+<a class="brand" href="#home">
+  <img src="Saarthi%20Resolve%20Final%20Logo.png" alt="Saarthi Resolve – Saarthi Resolve bilingual logo and taglines">
+<a href="#home">Home</a><a href="#services">Services</a>
+<a href="#saarthi-ally">Saarthi Ally</a>
+<a href="#mfd-desk">MFD Desk</a>
+<a href="#approach">Our Approach</a>
+<a href="#founder">Founder</a>
+<a href="#blogs">Blogs</a>
+<a href="#faqs">FAQs</a>
+<a class="pill" href="#contact">Start a Conversation</a>
     </nav>
   </div>
 </header>
@@ -102,22 +107,7 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
   </div>
 </section>
 
-<section class="section white" id="founder">
-  <div class="wrap founder">
-    <div><img class="founder-photo" src="founder-photo.png" alt="Founder of Saarthi Resolve" loading="lazy"></div>
-    <div class="founder-copy">
-      <div class="eyebrow">A note from the founder</div>
-      <h2>Some problems don’t need more follow-ups. They need the right questions.</h2>
-      <p>My own experiences taught me how complex it can be to navigate systems when something important is stuck. My professional journey of over 15 years in mutual fund and registrar and transfer agency operations taught me to look beyond the paperwork—to understand processes, identify bottlenecks, ask the right questions and recognise when an approach needs to change.</p>
-      <p>Over time, I began to see that these challenges were not isolated incidents. Individuals and families can find themselves navigating unfamiliar procedures, fragmented information, repeated follow-ups and uncertainty about what to do next. Whether the matter concerns investments, asset transmission, provident funds, unclaimed assets or an administrative grievance, knowing the process is only one part of the answer. Knowing how to navigate it matters just as much.</p>
-      <p>That is the thinking behind Saarthi Resolve. I want to bring together process knowledge, structured documentation, thoughtful communication and persistent follow-through to help people understand their options and take more informed next steps.</p>
-      <p>My approach is grounded in three principles: clarity before commitment, persistence with purpose, and honest expectations. Not every matter has a straightforward answer, and no outcome can be guaranteed. But every matter deserves to be understood carefully, approached methodically and handled with integrity.</p>
-      <p>Because persistence is not simply about refusing to give up. It is about knowing when to ask, when to probe, when to escalate and when to rethink the approach. The objective is not just to keep following up. It is to move things forward.</p>
-      <p class="signature">With purpose,<br><strong>Nidhi Shah</strong><br><span style="font-family:Lato,sans-serif;font-size:.92rem">Founder, Saarthi Resolve</span></p>
-      <p class="tagline">A resolve that does not dissolve.</p>
-    </div>
-  </div>
-</section>
+
 
 <section class="section white" id="services">
   <div class="wrap">
@@ -137,6 +127,200 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
   </div>
 </section>
 
+<section class="section white" id="saarthi-ally">
+  <div class="wrap">
+    <div class="eyebrow">Our Professional Network</div>
+    <h2>Saarthi Ally – The Right Connections, When They Matter</h2>
+
+    <p class="lead">
+      Saarthi Ally is a professional connection network created to bring
+      individuals, families and businesses closer to relevant service providers
+      across important personal, financial and professional needs.
+    </p>
+
+    <p>
+      From planning and documentation to family support and professional
+      services, we aim to make finding the right kind of assistance simpler.
+    </p>
+
+    <h3 style="margin-top:30px">Explore Our Network Categories</h3>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:22px">
+
+      <article class="service">
+        <div class="num">01 / FAMILY SUPPORT</div>
+        <h3>Funeral Service Providers</h3>
+        <p>Connections to funeral service providers who can assist families with arrangements and related practical requirements during difficult times.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">02 / SENIOR LIFESTYLE</div>
+        <h3>Senior Concierge</h3>
+        <p>Connections for older adults seeking social engagement, outings, hobby activities, group experiences and practical lifestyle assistance. This is not a medical, nursing or caregiving service.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">03 / FINANCIAL PROFESSIONALS</div>
+        <h3>Chartered Accountants</h3>
+        <p>Professional connections for taxation, accounting, financial documentation and related compliance requirements.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">04 / LEGAL SUPPORT</div>
+        <h3>Lawyers</h3>
+        <p>Connections with legal professionals for consultation, documentation, legal review and representation where required.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">05 / MUTUAL FUNDS</div>
+        <h3>Mutual Fund Distributors</h3>
+        <p>Connections with mutual fund distribution professionals for individuals seeking a distributor relationship.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">06 / LEGACY PLANNING</div>
+        <h3>Estate Planners</h3>
+        <p>Connections for estate organisation, succession planning and related documentation requirements.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">07 / HUMAN RESOURCES</div>
+        <h3>HR Service Providers</h3>
+        <p>Connections for recruitment support, HR administration and workplace-related professional requirements.</p>
+      </article>
+
+    </div>
+
+    <div class="callout" style="margin-top:30px">
+      <h3>How Saarthi Ally Works</h3>
+      <ol>
+        <li>Tell us what kind of professional assistance you are looking for.</li>
+        <li>We understand your requirement and identify the relevant category.</li>
+        <li>Where a suitable network connection is available, we facilitate an introduction.</li>
+        <li>You engage directly with the professional for their services.</li>
+      </ol>
+      <p>
+        Network categories do not necessarily indicate that providers are
+        currently onboarded. Introductions are subject to availability.
+        Professional services are independently delivered by the respective providers.
+      </p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px">
+
+      <div class="service">
+        <h3>Looking for a Professional?</h3>
+        <p>Share your requirement with us and enquire about a suitable connection.</p>
+        <a class="primary" href="mailto:connect@saarthiresolve.co.in?subject=Saarthi%20Ally%20Customer%20Enquiry">Customer Enquiry</a>
+      </div>
+
+      <div class="service">
+        <h3>Interested in Joining Saarthi Ally?</h3>
+        <p>We welcome enquiries from professionals and service providers across our network categories.</p>
+        <a class="primary" href="mailto:connect@saarthiresolve.co.in?subject=Saarthi%20Ally%20Partner%20Enquiry">Partner Enquiry</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  
+<section class="section" id="mfd-desk">
+  <div class="wrap">
+    <div class="eyebrow">Dedicated B2B Support</div>
+    <h2>MFD Desk – Operational Support for Mutual Fund Distributors</h2>
+
+    <p class="lead">
+      A dedicated administrative and operational support offering for
+      individual Mutual Fund Distributors, independent practices, distribution
+      firms and their teams.
+    </p>
+
+    <p>
+      MFD Desk is designed to help distributors manage operational
+      documentation, investor servicing coordination and administrative
+      follow-ups, allowing them to focus more effectively on their business
+      and investor relationships.
+    </p>
+
+    <h3 style="margin-top:30px">What We Support</h3>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:20px">
+
+      <article class="service">
+        <div class="num">01 / DOCUMENTATION</div>
+        <h3>Documentation Assistance</h3>
+        <p>Administrative support for organising forms, records, checklists and supporting documents.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">02 / INVESTOR SERVICING</div>
+        <h3>Investor Service Coordination</h3>
+        <p>Assistance in coordinating service requests, tracking pending requirements and organising follow-ups.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">03 / OPERATIONS</div>
+        <h3>Operational Support</h3>
+        <p>Structured assistance with operational workflows, documentation tracking and routine administrative requirements.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">04 / COMPLIANCE SUPPORT</div>
+        <h3>Process and Compliance Documentation</h3>
+        <p>Administrative assistance with organising compliance-related records, process documentation and applicable checklists.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">05 / GRIEVANCES</div>
+        <h3>Grievance Coordination</h3>
+        <p>Support with organising grievance details, maintaining case chronology and coordinating follow-ups through appropriate channels.</p>
+      </article>
+
+      <article class="service">
+        <div class="num">06 / TEAM SUPPORT</div>
+        <h3>Back-office Assistance</h3>
+        <p>Flexible administrative support for independent distributors, growing practices and larger distribution teams.</p>
+      </article>
+
+    </div>
+
+    <div class="callout" style="margin-top:30px">
+      <h3>Who Can Approach MFD Desk?</h3>
+      <ul>
+        <li>Individual Mutual Fund Distributors</li>
+        <li>New and growing distribution practices</li>
+        <li>Established MFD businesses</li>
+        <li>Large distribution firms and their operational teams</li>
+      </ul>
+    </div>
+
+    <div style="margin-top:30px">
+      <h3>How to Get Started</h3>
+      <ol>
+        <li>Share your business profile and support requirement.</li>
+        <li>We understand the nature and volume of administrative work involved.</li>
+        <li>We discuss the proposed scope, deliverables and timelines.</li>
+        <li>Work begins after the engagement is mutually agreed.</li>
+      </ol>
+    </div>
+
+    <div class="service" style="margin-top:28px">
+      <h3>Let's Discuss Your Operational Requirements</h3>
+      <p>Write to Saarthi Resolve to explore how MFD Desk can support your distribution practice or organisation.</p>
+      <a class="primary" href="mailto:connect@saarthiresolve.co.in?subject=MFD%20Desk%20Enquiry">Enquire About MFD Desk</a>
+    </div>
+
+    <p style="font-size:13px;color:#53636a;margin-top:20px">
+      MFD Desk provides administrative and operational support. It does not
+      provide investment advice, portfolio recommendations or regulatory
+      approvals. The scope of each engagement is agreed separately.
+    </p>
+  </div>
+</section>
+
+
+  
 <section class="section" id="approach">
   <div class="wrap">
     <div class="eyebrow">How it works</div>
@@ -148,6 +332,36 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
     </div>
   </div>
 </section>
+
+
+  
+<section class="section white" id="founder">
+  <div class="wrap founder">
+    <div>
+      <img class="founder-photo" src="founder-photo.png" alt="Founder of Saarthi Resolve" loading="lazy">
+    </div>
+    <div class="founder-copy">
+      <div class="eyebrow">A note from the founder</div>
+      <h2>Some problems don’t need more follow-ups. They need the right questions.</h2>
+
+      <p>My own experiences taught me how complex it can be to navigate systems when something important is stuck. My professional journey of over 15 years in mutual fund and registrar and transfer agency operations taught me to look beyond the paperwork—to understand processes, identify bottlenecks, ask the right questions and recognise when an approach needs to change.</p>
+
+      <p>Over time, I began to see that these challenges were not isolated incidents. Individuals and families can find themselves navigating unfamiliar procedures, fragmented information, repeated follow-ups and uncertainty about what to do next. Whether the matter concerns investments, asset transmission, provident funds, unclaimed assets or an administrative grievance, knowing the process is only one part of the answer. Knowing how to navigate it matters just as much.</p>
+
+      <p>That is the thinking behind Saarthi Resolve. I want to bring together process knowledge, structured documentation, thoughtful communication and persistent follow-through to help people understand their options and take more informed next steps.</p>
+
+      <p>My approach is grounded in three principles: clarity before commitment, persistence with purpose, and honest expectations. Not every matter has a straightforward answer, and no outcome can be guaranteed. But every matter deserves to be understood carefully, approached methodically and handled with integrity.</p>
+
+      <p>Because persistence is not simply about refusing to give up. It is about knowing when to ask, when to probe, when to escalate and when to rethink the approach. The objective is not just to keep following up. It is to move things forward.</p>
+
+      <p class="signature">With purpose,<br><strong>Nidhi Shah</strong><br><span style="font-family:Lato,sans-serif;font-size:.92rem">Founder, Saarthi Resolve</span></p>
+
+      <p class="tagline">A resolve that does not dissolve.</p>
+    </div>
+  </div>
+</section>
+
+  
 
 <section class="section white" id="about">
   <div class="wrap split">
@@ -163,6 +377,304 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
   </div>
 </section>
 
+<section class="section white" id="blogs">
+  <div class="wrap">
+    <div class="eyebrow">Knowledge & Insights</div>
+    <h2>From Confusion to Clarity – The Saarthi Blog</h2>
+
+    <p class="lead">
+      Practical information, process explainers and useful guidance to help
+      individuals, families and professionals understand administrative and
+      financial processes better.
+    </p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px">
+
+      <article class="service">
+        <div class="num">01 / EPFO & PENSION</div>
+        <h3>Understanding Your Provident Fund</h3>
+        <p>Guidance on PF transfers, final settlements, pension-related processes and common documentation requirements.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+      <article class="service">
+        <div class="num">02 / MUTUAL FUNDS</div>
+        <h3>Mutual Fund Transmission</h3>
+        <p>Understanding transmission after the death of an investor, documentation and the process of approaching the relevant institutions.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+      <article class="service">
+        <div class="num">03 / UNCLAIMED ASSETS</div>
+        <h3>Understanding IEPF</h3>
+        <p>Learn about unclaimed shares and dividends, the IEPF process and the importance of keeping records organised.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+      <article class="service">
+        <div class="num">04 / INSURANCE</div>
+        <h3>Bima Bharosa & Insurance Grievances</h3>
+        <p>Understand insurance grievance escalation, complaint documentation and structured follow-ups.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+      <article class="service">
+        <div class="num">05 / INVESTOR GRIEVANCES</div>
+        <h3>Knowing Where to Escalate</h3>
+        <p>An introduction to investor grievance channels, complaint chronology and the importance of evidence-based follow-ups.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+      <article class="service">
+        <div class="num">06 / DOCUMENTATION</div>
+        <h3>Getting Your Paperwork in Order</h3>
+        <p>Practical ways to organise applications, acknowledgements, correspondence and supporting documents.</p>
+        <p><strong>Coming soon</strong></p>
+      </article>
+
+    </div>
+
+    <div class="callout" style="margin-top:28px">
+      <h3>Have a topic you would like us to cover?</h3>
+      <p>Write to us with your questions or suggest a subject for a future Saarthi article.</p>
+      <a class="primary" href="mailto:connect@saarthiresolve.co.in?subject=Saarthi%20Blog%20Suggestion">Suggest a Topic</a>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="faqs">
+  <div class="wrap">
+    <div class="eyebrow">Frequently Asked Questions</div>
+    <h2>Clarity Before Commitment. Answers Before Action.</h2>
+    <p class="lead">
+      Understand what Saarthi Resolve does, how we approach complex
+      administrative matters, what our services cover and how an engagement
+      works.
+    </p>
+
+    <h3 style="margin-top:30px">About Saarthi Resolve</h3>
+    <div class="service">
+      <h3>1. What is Saarthi Resolve?</h3>
+      <p>Saarthi Resolve is an administrative assistance and grievance support initiative that helps individuals, families and businesses navigate complex processes through structured documentation, case assessment, process guidance, coordination and purposeful follow-ups.</p>
+
+      <h3>2. Why should I approach Saarthi Resolve?</h3>
+      <p>Many administrative matters become difficult because of fragmented information, unclear requirements, repeated submissions, multiple authorities and uncertainty about the next step. Saarthi brings structure to the matter, helps identify the gaps and develops a clear approach based on the facts and available documentation.</p>
+
+      <h3>3. What makes Saarthi Resolve different?</h3>
+      <p>We focus on understanding the case before recommending action. Our approach combines process knowledge, documentation discipline, chronology building, appropriate escalation and persistent follow-through. We do not believe in follow-ups without a clear purpose.</p>
+
+      <h3>4. Who can approach Saarthi Resolve?</h3>
+      <p>Individuals, families, nominees, legal heirs, investors, claimants, mutual fund distributors and organisations can approach us for assistance within our service scope.</p>
+
+      <h3>5. Does Saarthi Resolve guarantee an outcome?</h3>
+      <p>No. Decisions, approvals, settlements, transfers and grievance outcomes rest with the relevant institutions, authorities or service providers. Saarthi provides structured administrative support and does not guarantee a particular result.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Transmission Across Asset Categories</h3>
+    <div class="service">
+      <h3>6. What does transmission mean?</h3>
+      <p>Transmission is the process through which an asset or holding is transferred to an eligible nominee, legal heir, survivor or claimant following the death of an account holder or investor, subject to the applicable rules and documentation requirements.</p>
+
+      <h3>7. Which transmission matters can Saarthi assist with?</h3>
+      <p>Depending on the case and agreed scope, we can assist with administrative coordination and documentation for:</p>
+      <ul>
+        <li>Mutual fund holdings</li>
+        <li>Physical shares and securities</li>
+        <li>Demat accounts and securities held electronically</li>
+        <li>Bank deposits and eligible financial holdings</li>
+        <li>Insurance policy claims following the death of a policyholder</li>
+        <li>Provident Fund accumulations and related EPFO death claims</li>
+        <li>Pension and other eligible financial or institutional claims</li>
+        <li>Shares and dividends transferred to IEPF</li>
+      </ul>
+
+      <h3>8. How does the transmission process generally work?</h3>
+      <p>The process depends on the asset category and the institution holding the asset. Broadly, it involves identifying the asset and institution, establishing the claimant's capacity, understanding the applicable documentation checklist, preparing and organising the required records, submitting the application through the appropriate channel and tracking its progress.</p>
+
+      <h3>9. Does the transmission process remain the same for every institution?</h3>
+      <p>No. Mutual funds, registrars and transfer agents, companies, depositories, banks, insurers and government institutions may have different forms, documentation requirements and procedures. Each case must be assessed separately.</p>
+
+      <h3>10. Can Saarthi assist if there is no registered nominee?</h3>
+      <p>We can help understand the applicable process, identify the documentation requirements and organise the available records. The institution will determine the eligibility and documents required from the claimant or legal heirs.</p>
+
+      <h3>11. Can Saarthi help when transmission documents are incomplete or rejected?</h3>
+      <p>Yes, within our agreed administrative scope. We can review the stated deficiency, organise the available documentation, identify missing information and help plan an appropriate resubmission or follow-up.</p>
+
+      <h3>12. Can Saarthi handle multiple asset categories belonging to one deceased family member?</h3>
+      <p>Yes. A case may involve mutual funds, shares, bank holdings, insurance, provident fund and other assets. We can help map the different institutions, track requirements and organise the workstream for each category. The scope is assessed on the overall complexity of the matter.</p>
+    </div>
+
+    <h3 style="margin-top:30px">EPFO, PF, Pension and Death Claims</h3>
+    <div class="service">
+      <h3>13. What EPFO-related matters can Saarthi assist with?</h3>
+      <p>Our administrative support may cover PF transfers, final settlements, claim-related documentation, pension processes, grievance coordination, pending claims and follow-ups with the relevant EPFO offices.</p>
+
+      <h3>14. What happens to PF accumulations when a member passes away?</h3>
+      <p>Eligible beneficiaries may need to initiate the applicable death-related claim process for the member's provident fund accumulation. The claim route and documentation depend on the member's records, nomination, family details and applicable EPFO requirements.</p>
+
+      <h3>15. Can Saarthi assist with EPFO transmission after the death of a member?</h3>
+      <p>Yes. We can help identify the relevant claim requirements, organise member and claimant information, prepare documentation checklists and coordinate administrative follow-ups. Eligibility and claim approval are determined by EPFO.</p>
+
+      <h3>16. Can family pension and other death-related EPFO benefits be covered?</h3>
+      <p>We can assist with understanding the administrative process and documentation requirements for eligible pension and related death claims. The applicable benefits and eligibility are determined by EPFO under the relevant provisions.</p>
+
+      <h3>17. What if the deceased member's PF accounts or employment records are not properly mapped?</h3>
+      <p>We can help organise available employment and account information, identify apparent discrepancies and structure the appropriate clarification or grievance follow-up.</p>
+
+      <h3>18. Can Saarthi help with delayed, rejected or unresolved EPFO claims?</h3>
+      <p>We can review the available claim history and correspondence, identify the stated issue, organise supporting records and help determine appropriate follow-up or escalation channels.</p>
+    </div>
+
+    <h3 style="margin-top:30px">IEPF and Unclaimed Assets</h3>
+    <div class="service">
+      <h3>19. What is IEPF?</h3>
+      <p>The Investor Education and Protection Fund is associated with unclaimed dividends and specified securities transferred under the applicable legal framework. Eligible claimants may need to follow the prescribed process to seek a refund or restoration.</p>
+
+      <h3>20. Can Saarthi assist with IEPF claims?</h3>
+      <p>Yes. We can help organise the available shareholding and dividend information, understand the applicable documentation requirements, prepare a case checklist and coordinate administrative follow-ups.</p>
+
+      <h3>21. What if the shares are in physical form or the original certificates are missing?</h3>
+      <p>We can help understand the documentation and procedural requirements relevant to the circumstances, including the applicable process for duplicate or replacement documentation where required. The concerned company, registrar or authority determines acceptance.</p>
+
+      <h3>22. Can IEPF matters involving deceased shareholders be handled?</h3>
+      <p>Yes. Such cases may involve both transmission-related requirements and the applicable IEPF claim process. We can help organise the two sets of requirements and coordinate the administrative steps within the agreed scope.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Investor and Insurance Grievances</h3>
+    <div class="service">
+      <h3>23. What types of grievances can Saarthi assist with?</h3>
+      <p>Depending on the matter, we can assist with administrative grievance preparation, documentation, chronology building, follow-ups and escalation planning involving relevant institutions and agencies.</p>
+
+      <h3>24. Which grievance channels or agencies may be relevant?</h3>
+      <p>Depending on the nature of the matter, these may include:</p>
+      <ul>
+        <li>Mutual fund and registrar grievance channels</li>
+        <li>AMFI-related grievance channels</li>
+        <li>SEBI and its investor grievance mechanism</li>
+        <li>IRDAI and Bima Bharosa for insurance grievances</li>
+        <li>EPFO grievance mechanisms and CPGRAMS, where applicable</li>
+        <li>RBI's grievance redressal mechanism and Ombudsman framework, where applicable</li>
+        <li>IEPF and the relevant company or registrar channels</li>
+      </ul>
+      <p>The appropriate channel depends on the institution, issue, jurisdiction and stage of the complaint.</p>
+
+      <h3>25. Can Saarthi help if I have already raised multiple complaints?</h3>
+      <p>Yes. We can review the available complaint references, acknowledgements, responses and correspondence, prepare a chronology and assess whether a further clarification, follow-up or escalation may be appropriate.</p>
+
+      <h3>26. What is Bima Bharosa?</h3>
+      <p>Bima Bharosa is an insurance grievance-related platform. Saarthi can assist with understanding the process, organising complaint information and planning follow-ups through relevant channels.</p>
+
+      <h3>27. Does Saarthi represent me before a regulator or provide legal representation?</h3>
+      <p>Our work is administrative and process-oriented. We do not claim to be a regulator, statutory authority or legal representative. Where legal advice or formal representation is required, an appropriately qualified professional should be engaged.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Our Scope of Work</h3>
+    <div class="service">
+      <h3>28. What exactly does Saarthi do after receiving a case?</h3>
+      <p>Our work may include:</p>
+      <ul>
+        <li>Initial case understanding and assessment</li>
+        <li>Review and organisation of available documents</li>
+        <li>Preparation of a case chronology and requirement checklist</li>
+        <li>Identification of gaps, pending actions and relevant process channels</li>
+        <li>Administrative documentation and submission support</li>
+        <li>Grievance drafting and escalation planning within the agreed scope</li>
+        <li>Tracking, coordination and structured follow-ups</li>
+        <li>Progress updates and closure documentation for the agreed assignment</li>
+      </ul>
+
+      <h3>29. Does Saarthi take over the client's legal or financial decisions?</h3>
+      <p>No. Clients remain responsible for their declarations, eligibility information, legal decisions and final submissions wherever required. Saarthi provides administrative assistance within the agreed scope.</p>
+
+      <h3>30. Does Saarthi handle every case from beginning to end?</h3>
+      <p>The scope depends on the case assessment and engagement agreed. Some assignments may involve an initial assessment or documentation review, while others may require a longer engagement involving multiple institutions and follow-ups.</p>
+
+      <h3>31. Can Saarthi refuse or recommend against taking up a case?</h3>
+      <p>Yes. If a matter falls outside our expertise, service scope or practical ability to assist, we may explain the limitation and decline the engagement or suggest an appropriate professional direction.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Fees, Assessment and Formal Engagement</h3>
+    <div class="service">
+      <h3>32. Does Saarthi have a fixed fee for every service?</h3>
+      <p>No. Fees are not confirmed merely on the basis of a written enquiry or service category. Each case is assessed individually before a fee proposal is prepared.</p>
+
+      <h3>33. How are fees determined?</h3>
+      <p>Fees are determined after considering the nature of the matter, number of institutions involved, complexity, documentation available, work required, expected coordination and the overall scope of engagement.</p>
+
+      <h3>34. Will I receive a fee quotation immediately after writing to Saarthi?</h3>
+      <p>No. An initial enquiry helps us understand the broad requirement. A fee proposal is shared only after sufficient case assessment to determine the nature and extent of the work involved.</p>
+
+      <h3>35. What happens after the case assessment?</h3>
+      <p>We explain the proposed scope of work, expected deliverables, responsibilities, indicative timelines where possible and applicable professional fees. The client can review the proposal before deciding whether to proceed.</p>
+
+      <h3>36. When is a contract or engagement letter signed?</h3>
+      <p>Once the case assessment is completed and the scope and fees are mutually agreed, Saarthi issues the appropriate written contract or engagement letter. The document records the agreed work, deliverables, responsibilities, terms and applicable conditions.</p>
+
+      <h3>37. Does Saarthi begin work before the engagement letter is accepted?</h3>
+      <p>No. Formal work begins only after the client has reviewed and accepted the engagement terms and completed the required formalities. An initial enquiry or preliminary discussion does not constitute a formal engagement.</p>
+
+      <h3>38. Can the scope or fees change if new facts emerge?</h3>
+      <p>If additional work, institutions, documentation gaps or complexities emerge beyond the original agreed scope, any proposed change will be discussed with the client and mutually agreed in writing before the additional work is undertaken.</p>
+    </div>
+
+    <h3 style="margin-top:30px">Confidentiality and Client Responsibilities</h3>
+    <div class="service">
+      <h3>39. What documents should I share at the enquiry stage?</h3>
+      <p>Begin with a brief description of the matter, the institution involved, the broad timeline and the steps already taken. Share further documents only when requested for assessment or the agreed assignment.</p>
+
+      <h3>40. How should sensitive documents be shared?</h3>
+      <p>Use an appropriate and agreed channel for sensitive documents. Never share passwords, OTPs, full bank credentials or unmasked identity documents over ordinary email or WhatsApp.</p>
+
+      <h3>41. What is expected from the client?</h3>
+      <p>Clients are expected to provide accurate information, relevant documents, timely clarifications and required authorisations. Delays in receiving information or responses from institutions may affect timelines.</p>
+
+      <h3>42. Can I approach Saarthi for a matter not listed on the website?</h3>
+      <p>Yes. You may write to us with the nature of your requirement. We will assess whether it falls within our service scope and advise whether we can assist.</p>
+    </div>
+
+    <div class="callout" style="margin-top:30px">
+      <h3>Every Case Deserves to Be Understood First.</h3>
+      <p>Tell us what is stuck. We will begin by understanding the matter, assessing the requirements and explaining the possible next steps.</p>
+      <a class="primary" href="#contact">Start a Conversation</a>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="social-media">
+  <div class="wrap">
+    <div class="eyebrow">Stay Connected</div>
+    <h2>Social Media Presence</h2>
+    <p class="lead">
+      Follow Saarthi Resolve for practical guidance, process awareness,
+      updates and insights. Connect with our founder for professional
+      perspectives and updates.
+    </p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px">
+
+      <article class="service">
+        <h3>Saarthi Resolve on LinkedIn</h3>
+        <p>Follow our company page for professional updates, service information and educational posts.</p>
+        <a class="primary" href="https://www.linkedin.com/company/144015660/" target="_blank" rel="noopener">Visit LinkedIn</a>
+      </article>
+
+      <article class="service">
+        <h3>Saarthi Resolve on Instagram</h3>
+        <p>Follow our Instagram page for awareness content, explainers and updates.</p>
+        <a class="primary" href="https://www.instagram.com/saarthiresolve/" target="_blank" rel="noopener">Visit Instagram</a>
+      </article>
+
+      <article class="service">
+        <h3>Connect with the Founder</h3>
+        <p>Connect with Nidhi Shah for professional insights and updates.</p>
+        <a class="primary" href="https://www.linkedin.com/in/nidhi-shah-a6b01832a/" target="_blank" rel="noopener">Nidhi Shah on LinkedIn</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+  
 <section class="section contact" id="contact">
   <div class="wrap">
     <div class="eyebrow">Start a conversation</div>
@@ -177,6 +689,20 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
         <div style="margin-top:14px">
   <div style="font-size:.82rem;color:#b8d9d0;text-transform:uppercase;letter-spacing:.12em">Business Address</div>
   <p>C/O Ascend Coworks Private Limited, B-205-206, Dhanashree Heights, Near Domino's Pizza, Andheri West, Mumbai - 400058, Maharashtra, India</p>
+  <div style="margin-top:24px">
+  <h3>Connect With Us</h3>
+  <p>Follow Saarthi Resolve and connect with our founder.</p>
+
+  <p>
+    <a class="email" href="https://www.linkedin.com/company/144015660/" target="_blank" rel="noopener">Saarthi Resolve on LinkedIn</a>
+  </p>
+  <p>
+    <a class="email" href="https://www.instagram.com/saarthiresolve/" target="_blank" rel="noopener">Saarthi Resolve on Instagram</a>
+  </p>
+  <p>
+    <a class="email" href="https://www.linkedin.com/in/nidhi-shah-a6b01832a/" target="_blank" rel="noopener">Nidhi Shah on LinkedIn</a>
+  </p>
+</div>
   <p style="margin-top:8px">Working Hours: Monday to Friday, 10:00 AM – 5:30 PM</p>
   <!-- RAISE A SERVICE REQUEST BUTTON AND POPUP -->
 <div style="margin-top:24px">
@@ -283,7 +809,7 @@ h1{font-size:clamp(2.65rem,6vw,5rem);line-height:1.04;max-width:800px;margin:18p
 </main>
 <footer class="footer">
   <div class="wrap">
-    <div class="footerrow"><span><img src="Saarthi Resolve Final Logo" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:8px"><strong>SAARTHI RESOLVE</strong> · A resolve that does not dissolve.</span><span>© <span id="year">2026</span> Saarthi Resolve</span></div>
+    <div class="footerrow"><span><img src="Saarthi%20Resolve%20Final%20Logo.png" alt="" style="width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:8px"><strong>SAARTHI RESOLVE</strong> · A resolve that does not dissolve.</span><span>© <span id="year">2026</span> Saarthi Resolve</span></div>
     <p class="disclaimer">This website provides general information about administrative assistance services. It is not legal, tax, investment or financial advice. Saarthi Resolve does not represent any government department, regulator, mutual fund house or other institution. No result or resolution is guaranteed. Services are subject to a confirmed scope, applicable law and any required registrations or authorisations. Please consult a qualified professional for legal or regulated advice.</p>
   </div>
 </footer>
